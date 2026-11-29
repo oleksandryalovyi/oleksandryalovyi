@@ -35,5 +35,5 @@
 <!-- HABITICA:START -->
 🎯  Completed **3** tasks today           
 📅  Completed **32** tasks this week           
-⭐  Completed **276** tasks this month
+⭐  Completed **266** tasks this month
 <!-- HABITICA:END -->
