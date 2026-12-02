@@ -33,7 +33,9 @@
 ## Habitica Stats
 
 <!-- HABITICA:START -->
-🎯  Completed **3** tasks today           
-📅  Completed **28** tasks this week           
-⭐  Completed **266** tasks this month
+<p align="center"><img src="habitica-avatar.svg" width="140" alt="Habitica avatar" /></p>
+
+🎯  Completed **6** tasks today  
+📅  Completed **42** tasks in the last 7 days  
+⭐  Completed **266** tasks in the last 30 days
 <!-- HABITICA:END -->
