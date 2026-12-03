@@ -30,7 +30,7 @@
 	</table>
 </div>
 
-## Habitica Stats
+## Habitica Stats (RPG habit-tracker)
 
 <!-- HABITICA:START -->
 <p align="left"><img src="habitica-avatar.svg" width="140" alt="Habitica avatar" /></p>
