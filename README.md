@@ -35,7 +35,7 @@
 <!-- HABITICA:START -->
 <p align="left"><img src="habitica-avatar.svg" width="140" alt="Habitica avatar" /></p>
 
-🎯  Completed **6** tasks today  
-📅  Completed **42** tasks in the last 7 days  
-⭐  Completed **266** tasks in the last 30 days
+🎯  Completed **5** tasks today  
+📅  Completed **53** tasks in the last 7 days  
+⭐  Completed **265** tasks in the last 30 days
 <!-- HABITICA:END -->
