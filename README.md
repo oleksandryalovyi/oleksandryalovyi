@@ -33,9 +33,10 @@
 ## Habitica Stats (RPG habit-tracker)
 
 <!-- HABITICA:START -->
-<p align="left"><img src="habitica-avatar.svg" width="140" alt="Habitica avatar" /></p>
+<img src="habitica-avatar.svg" width="140" alt="My Habitica avatar" />
 
-🎯  Completed **5** tasks today  
-📅  Completed **53** tasks in the last 7 days  
-⭐  Completed **265** tasks in the last 30 days
+🎯  Today: **4** of **5** dailies done  
+🔥  Best daily streak: **75 days**  
+🏆  Perfect days: **268**  
+⚔️  Level **75** Rogue
 <!-- HABITICA:END -->
