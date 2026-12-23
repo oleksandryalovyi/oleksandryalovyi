@@ -35,8 +35,8 @@
 <!-- HABITICA:START -->
 <img src="habitica-avatar.svg" width="140" alt="My Habitica avatar" />
 
-🎯  Today: **3** of **5** dailies done  
+🎯  Today: **2** of **4** dailies done  
 🔥  Best daily streak: **91 days**  
-🏆  Perfect days: **277**  
+🏆  Perfect days: **278**  
 ⚔️  Level **76** Rogue
 <!-- HABITICA:END -->
